@@ -16,7 +16,7 @@ Public repos using C, by share of the repo.
 | **[1brc-os](https://git.airies.net/vifair22/1brc-os)** | 84.9% | A single-purpose unikernel for the One Billion Row Challenge: boots from UEFI, parses a billion rows, prints the result, and halts. |
 | **[C Backup](https://git.airies.net/vifair22/c-backup)** | 79.8% | A content-addressed, deduplicating backup daemon in C; one c-backupd per machine. |
 | **[C-Log](https://git.airies.net/vifair22/c-log)** | 79.0% | Small, header-only logging library for C and C++ with colored output and timestamps. |
-| **[Airies-UPS-C](https://git.airies.net/vifair22/airies-ups-c)** | 63.4% | UPS management platform in C that replaces APC PowerChute: a self-contained daemon plus web UI talking to the hardware directly. |
+| **[Airies-UPS-C](https://git.airies.net/vifair22/airies-ups-c)** | 64.5% | UPS management platform in C that replaces APC PowerChute: a self-contained daemon plus web UI talking to the hardware directly. |
 | **[OG Xbox Reboot to Dev](https://git.airies.net/vifair22/og-xbox-reboot-to-dev)** | 26.1% | Reboot Cerbios to Dev mode or back to Release |
 | **[tp-fingerprint](https://git.airies.net/vifair22/tp-fingerprint)** | 5.7% | Fingerprint authentication for the ThinkPad T480 Synaptics reader and the C14 Chromebook's fingerprint MCU: a Go daemon, a C PAM module, and a CLI. |
 | **[falcon-asm](https://git.airies.net/vifair22/falcon-asm)** | 0.6% | Language server for GAS (AT&T) x86 assembly: hover, semantic highlighting, ISA and mode diagnostics |
